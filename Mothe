@@ -1,0 +1,7 @@
+echo "# Gestion" >> README.md 
+git init 
+git add README.md 
+git commit -m "premier commit" 
+git branch -M main 
+git remote add origin https://github.com/marcelfabrice237-rgb/Management.git
+ git push -u origin main
